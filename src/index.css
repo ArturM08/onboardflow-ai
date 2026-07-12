@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Sygnia Tactical Cyber Brand Colors */
+  --color-sygnia-gold: #c4a578;
+  --color-sygnia-gold-glow: rgba(196, 165, 120, 0.15);
+  --color-sygnia-gold-glow-strong: rgba(196, 165, 120, 0.45);
+  --color-sygnia-green: #3b4c41;
+  --color-sygnia-green-light: #485c4f;
+  --color-sygnia-red: #e31b23;
+  --color-sygnia-red-glow: rgba(227, 27, 35, 0.15);
+  --color-sygnia-red-glow-strong: rgba(227, 27, 35, 0.4);
+  --color-sygnia-black: #0c0e0f;
+  --color-sygnia-panel: #131619;
+  --color-sygnia-panel-light: #1c2125;
+  --color-sygnia-border: #2c343c;
+  --color-sygnia-text: #F4F4F6;
+  --color-sygnia-muted: #8e9a9e;
+}
+
+/* Custom scrollbars for dashboard views */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.5);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(203, 213, 225, 0.8);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.8);
+}

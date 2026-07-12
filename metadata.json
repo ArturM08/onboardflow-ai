@@ -1,0 +1,6 @@
+{
+  "name": "Sygnia Onboarding Platform",
+  "description": "An AI-powered client onboarding platform tailored with Sygnia high-performance cybersecurity branding. Features the 'We Cyber Harder!' motto, Monday.com Excel/Notion parsing, and live tactical AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
